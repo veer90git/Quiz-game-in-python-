@@ -1,0 +1,1002 @@
+[
+    {
+        "question": "What is H2O commonly known as? (Q1)",
+        "options": [
+            "A) Water",
+            "B) Oxygen",
+            "C) Hydrogen",
+            "D) Salt"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "The Sun is a? (Q2)",
+        "options": [
+            "A) Planet",
+            "B) Star",
+            "C) Moon",
+            "D) Comet"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which gas do plants produce during photosynthesis? (Q3)",
+        "options": [
+            "A) Oxygen",
+            "B) Carbon Dioxide",
+            "C) Nitrogen",
+            "D) Hydrogen"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is the boiling point of water? (Q4)",
+        "options": [
+            "A) 50\u00b0C",
+            "B) 100\u00b0C",
+            "C) 0\u00b0C",
+            "D) 200\u00b0C"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which part of the plant absorbs water? (Q5)",
+        "options": [
+            "A) Stem",
+            "B) Leaf",
+            "C) Root",
+            "D) Flower"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which planet is closest to the Sun? (Q6)",
+        "options": [
+            "A) Mercury",
+            "B) Venus",
+            "C) Earth",
+            "D) Mars"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What force keeps us on the ground? (Q7)",
+        "options": [
+            "A) Magnetism",
+            "B) Gravity",
+            "C) Friction",
+            "D) Tension"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which organ pumps blood in the human body? (Q8)",
+        "options": [
+            "A) Brain",
+            "B) Lungs",
+            "C) Heart",
+            "D) Kidney"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What do bees produce? (Q9)",
+        "options": [
+            "A) Milk",
+            "B) Honey",
+            "C) Wax",
+            "D) Oil"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which planet is known as the Red Planet? (Q10)",
+        "options": [
+            "A) Venus",
+            "B) Mars",
+            "C) Jupiter",
+            "D) Saturn"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "2 + 2 equals? (Q11)",
+        "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "5 \u00d7 6 equals? (Q12)",
+        "options": [
+            "A) 30",
+            "B) 20",
+            "C) 25",
+            "D) 35"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is 10 \u00f7 2? (Q13)",
+        "options": [
+            "A) 2",
+            "B) 5",
+            "C) 10",
+            "D) 20"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which shape has 4 equal sides? (Q14)",
+        "options": [
+            "A) Triangle",
+            "B) Rectangle",
+            "C) Square",
+            "D) Circle"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is 7 + 8? (Q15)",
+        "options": [
+            "A) 14",
+            "B) 15",
+            "C) 16",
+            "D) 17"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is 9 \u2212 3? (Q16)",
+        "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 9"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Half of 50 is? (Q17)",
+        "options": [
+            "A) 15",
+            "B) 20",
+            "C) 25",
+            "D) 30"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is the value of \u03c0 (approx)? (Q18)",
+        "options": [
+            "A) 3.14",
+            "B) 2.14",
+            "C) 3.41",
+            "D) 4.13"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "10 \u00d7 0 equals? (Q19)",
+        "options": [
+            "A) 0",
+            "B) 10",
+            "C) 1",
+            "D) 100"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which number is even? (Q20)",
+        "options": [
+            "A) 7",
+            "B) 9",
+            "C) 12",
+            "D) 15"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is the capital of India? (Q21)",
+        "options": [
+            "A) Mumbai",
+            "B) New Delhi",
+            "C) Kolkata",
+            "D) Chennai"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Who is known as the Father of India? (Q22)",
+        "options": [
+            "A) Jawaharlal Nehru",
+            "B) Mahatma Gandhi",
+            "C) Bhagat Singh",
+            "D) Subhash Chandra Bose"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which continent is Egypt in? (Q23)",
+        "options": [
+            "A) Asia",
+            "B) Africa",
+            "C) Europe",
+            "D) Australia"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which ocean is the largest? (Q24)",
+        "options": [
+            "A) Atlantic",
+            "B) Indian",
+            "C) Pacific",
+            "D) Arctic"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which is the tallest animal? (Q25)",
+        "options": [
+            "A) Elephant",
+            "B) Giraffe",
+            "C) Tiger",
+            "D) Horse"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which country is known as the Land of the Rising Sun? (Q26)",
+        "options": [
+            "A) China",
+            "B) Japan",
+            "C) Thailand",
+            "D) Korea"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which is the largest planet in our solar system? (Q27)",
+        "options": [
+            "A) Jupiter",
+            "B) Mars",
+            "C) Saturn",
+            "D) Earth"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which language is spoken in Brazil? (Q28)",
+        "options": [
+            "A) Spanish",
+            "B) Portuguese",
+            "C) French",
+            "D) English"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which month comes after June? (Q29)",
+        "options": [
+            "A) May",
+            "B) July",
+            "C) August",
+            "D) April"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Who invented the light bulb? (Q30)",
+        "options": [
+            "A) Thomas Edison",
+            "B) Alexander Graham Bell",
+            "C) Nikola Tesla",
+            "D) Isaac Newton"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What does CPU stand for? (Q31)",
+        "options": [
+            "A) Central Process Unit",
+            "B) Central Processing Unit",
+            "C) Computer Processing Unit",
+            "D) Central Power Unit"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which of these is an input device? (Q32)",
+        "options": [
+            "A) Monitor",
+            "B) Keyboard",
+            "C) Printer",
+            "D) Speaker"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is the brain of a computer? (Q33)",
+        "options": [
+            "A) RAM",
+            "B) CPU",
+            "C) Hard Disk",
+            "D) Motherboard"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which device stores data permanently? (Q34)",
+        "options": [
+            "A) RAM",
+            "B) Hard Drive",
+            "C) CPU",
+            "D) Monitor"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which software is used to browse the internet? (Q35)",
+        "options": [
+            "A) Word Processor",
+            "B) Browser",
+            "C) Compiler",
+            "D) Spreadsheet"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which language is used to create websites? (Q36)",
+        "options": [
+            "A) HTML",
+            "B) C++",
+            "C) Python",
+            "D) Java"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What does RAM stand for? (Q37)",
+        "options": [
+            "A) Random Access Memory",
+            "B) Read Access Memory",
+            "C) Run Access Memory",
+            "D) Real Access Memory"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which of these is an output device? (Q38)",
+        "options": [
+            "A) Mouse",
+            "B) Printer",
+            "C) Keyboard",
+            "D) Microphone"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is the full form of URL? (Q39)",
+        "options": [
+            "A) Uniform Resource Locator",
+            "B) Uniform Read Link",
+            "C) Universal Resource Link",
+            "D) United Resource Locator"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which is a search engine? (Q40)",
+        "options": [
+            "A) Google",
+            "B) Windows",
+            "C) Linux",
+            "D) Python"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is H2O commonly known as? (Q41)",
+        "options": [
+            "A) Water",
+            "B) Oxygen",
+            "C) Hydrogen",
+            "D) Salt"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "The Sun is a? (Q42)",
+        "options": [
+            "A) Planet",
+            "B) Star",
+            "C) Moon",
+            "D) Comet"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which gas do plants produce during photosynthesis? (Q43)",
+        "options": [
+            "A) Oxygen",
+            "B) Carbon Dioxide",
+            "C) Nitrogen",
+            "D) Hydrogen"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is the boiling point of water? (Q44)",
+        "options": [
+            "A) 50\u00b0C",
+            "B) 100\u00b0C",
+            "C) 0\u00b0C",
+            "D) 200\u00b0C"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which part of the plant absorbs water? (Q45)",
+        "options": [
+            "A) Stem",
+            "B) Leaf",
+            "C) Root",
+            "D) Flower"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which planet is closest to the Sun? (Q46)",
+        "options": [
+            "A) Mercury",
+            "B) Venus",
+            "C) Earth",
+            "D) Mars"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What force keeps us on the ground? (Q47)",
+        "options": [
+            "A) Magnetism",
+            "B) Gravity",
+            "C) Friction",
+            "D) Tension"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which organ pumps blood in the human body? (Q48)",
+        "options": [
+            "A) Brain",
+            "B) Lungs",
+            "C) Heart",
+            "D) Kidney"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What do bees produce? (Q49)",
+        "options": [
+            "A) Milk",
+            "B) Honey",
+            "C) Wax",
+            "D) Oil"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which planet is known as the Red Planet? (Q50)",
+        "options": [
+            "A) Venus",
+            "B) Mars",
+            "C) Jupiter",
+            "D) Saturn"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "2 + 2 equals? (Q51)",
+        "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "5 \u00d7 6 equals? (Q52)",
+        "options": [
+            "A) 30",
+            "B) 20",
+            "C) 25",
+            "D) 35"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is 10 \u00f7 2? (Q53)",
+        "options": [
+            "A) 2",
+            "B) 5",
+            "C) 10",
+            "D) 20"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which shape has 4 equal sides? (Q54)",
+        "options": [
+            "A) Triangle",
+            "B) Rectangle",
+            "C) Square",
+            "D) Circle"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is 7 + 8? (Q55)",
+        "options": [
+            "A) 14",
+            "B) 15",
+            "C) 16",
+            "D) 17"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is 9 \u2212 3? (Q56)",
+        "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 9"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Half of 50 is? (Q57)",
+        "options": [
+            "A) 15",
+            "B) 20",
+            "C) 25",
+            "D) 30"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is the value of \u03c0 (approx)? (Q58)",
+        "options": [
+            "A) 3.14",
+            "B) 2.14",
+            "C) 3.41",
+            "D) 4.13"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "10 \u00d7 0 equals? (Q59)",
+        "options": [
+            "A) 0",
+            "B) 10",
+            "C) 1",
+            "D) 100"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which number is even? (Q60)",
+        "options": [
+            "A) 7",
+            "B) 9",
+            "C) 12",
+            "D) 15"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is the capital of India? (Q61)",
+        "options": [
+            "A) Mumbai",
+            "B) New Delhi",
+            "C) Kolkata",
+            "D) Chennai"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Who is known as the Father of India? (Q62)",
+        "options": [
+            "A) Jawaharlal Nehru",
+            "B) Mahatma Gandhi",
+            "C) Bhagat Singh",
+            "D) Subhash Chandra Bose"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which continent is Egypt in? (Q63)",
+        "options": [
+            "A) Asia",
+            "B) Africa",
+            "C) Europe",
+            "D) Australia"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which ocean is the largest? (Q64)",
+        "options": [
+            "A) Atlantic",
+            "B) Indian",
+            "C) Pacific",
+            "D) Arctic"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which is the tallest animal? (Q65)",
+        "options": [
+            "A) Elephant",
+            "B) Giraffe",
+            "C) Tiger",
+            "D) Horse"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which country is known as the Land of the Rising Sun? (Q66)",
+        "options": [
+            "A) China",
+            "B) Japan",
+            "C) Thailand",
+            "D) Korea"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which is the largest planet in our solar system? (Q67)",
+        "options": [
+            "A) Jupiter",
+            "B) Mars",
+            "C) Saturn",
+            "D) Earth"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which language is spoken in Brazil? (Q68)",
+        "options": [
+            "A) Spanish",
+            "B) Portuguese",
+            "C) French",
+            "D) English"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which month comes after June? (Q69)",
+        "options": [
+            "A) May",
+            "B) July",
+            "C) August",
+            "D) April"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Who invented the light bulb? (Q70)",
+        "options": [
+            "A) Thomas Edison",
+            "B) Alexander Graham Bell",
+            "C) Nikola Tesla",
+            "D) Isaac Newton"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What does CPU stand for? (Q71)",
+        "options": [
+            "A) Central Process Unit",
+            "B) Central Processing Unit",
+            "C) Computer Processing Unit",
+            "D) Central Power Unit"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which of these is an input device? (Q72)",
+        "options": [
+            "A) Monitor",
+            "B) Keyboard",
+            "C) Printer",
+            "D) Speaker"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is the brain of a computer? (Q73)",
+        "options": [
+            "A) RAM",
+            "B) CPU",
+            "C) Hard Disk",
+            "D) Motherboard"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which device stores data permanently? (Q74)",
+        "options": [
+            "A) RAM",
+            "B) Hard Drive",
+            "C) CPU",
+            "D) Monitor"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which software is used to browse the internet? (Q75)",
+        "options": [
+            "A) Word Processor",
+            "B) Browser",
+            "C) Compiler",
+            "D) Spreadsheet"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which language is used to create websites? (Q76)",
+        "options": [
+            "A) HTML",
+            "B) C++",
+            "C) Python",
+            "D) Java"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What does RAM stand for? (Q77)",
+        "options": [
+            "A) Random Access Memory",
+            "B) Read Access Memory",
+            "C) Run Access Memory",
+            "D) Real Access Memory"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which of these is an output device? (Q78)",
+        "options": [
+            "A) Mouse",
+            "B) Printer",
+            "C) Keyboard",
+            "D) Microphone"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is the full form of URL? (Q79)",
+        "options": [
+            "A) Uniform Resource Locator",
+            "B) Uniform Read Link",
+            "C) Universal Resource Link",
+            "D) United Resource Locator"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which is a search engine? (Q80)",
+        "options": [
+            "A) Google",
+            "B) Windows",
+            "C) Linux",
+            "D) Python"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is H2O commonly known as? (Q81)",
+        "options": [
+            "A) Water",
+            "B) Oxygen",
+            "C) Hydrogen",
+            "D) Salt"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "The Sun is a? (Q82)",
+        "options": [
+            "A) Planet",
+            "B) Star",
+            "C) Moon",
+            "D) Comet"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which gas do plants produce during photosynthesis? (Q83)",
+        "options": [
+            "A) Oxygen",
+            "B) Carbon Dioxide",
+            "C) Nitrogen",
+            "D) Hydrogen"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is the boiling point of water? (Q84)",
+        "options": [
+            "A) 50\u00b0C",
+            "B) 100\u00b0C",
+            "C) 0\u00b0C",
+            "D) 200\u00b0C"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which part of the plant absorbs water? (Q85)",
+        "options": [
+            "A) Stem",
+            "B) Leaf",
+            "C) Root",
+            "D) Flower"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which planet is closest to the Sun? (Q86)",
+        "options": [
+            "A) Mercury",
+            "B) Venus",
+            "C) Earth",
+            "D) Mars"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What force keeps us on the ground? (Q87)",
+        "options": [
+            "A) Magnetism",
+            "B) Gravity",
+            "C) Friction",
+            "D) Tension"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which organ pumps blood in the human body? (Q88)",
+        "options": [
+            "A) Brain",
+            "B) Lungs",
+            "C) Heart",
+            "D) Kidney"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What do bees produce? (Q89)",
+        "options": [
+            "A) Milk",
+            "B) Honey",
+            "C) Wax",
+            "D) Oil"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which planet is known as the Red Planet? (Q90)",
+        "options": [
+            "A) Venus",
+            "B) Mars",
+            "C) Jupiter",
+            "D) Saturn"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "2 + 2 equals? (Q91)",
+        "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "5 \u00d7 6 equals? (Q92)",
+        "options": [
+            "A) 30",
+            "B) 20",
+            "C) 25",
+            "D) 35"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "What is 10 \u00f7 2? (Q93)",
+        "options": [
+            "A) 2",
+            "B) 5",
+            "C) 10",
+            "D) 20"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Which shape has 4 equal sides? (Q94)",
+        "options": [
+            "A) Triangle",
+            "B) Rectangle",
+            "C) Square",
+            "D) Circle"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is 7 + 8? (Q95)",
+        "options": [
+            "A) 14",
+            "B) 15",
+            "C) 16",
+            "D) 17"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "What is 9 \u2212 3? (Q96)",
+        "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 9"
+        ],
+        "answer": "B"
+    },
+    {
+        "question": "Half of 50 is? (Q97)",
+        "options": [
+            "A) 15",
+            "B) 20",
+            "C) 25",
+            "D) 30"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What is the value of \u03c0 (approx)? (Q98)",
+        "options": [
+            "A) 3.14",
+            "B) 2.14",
+            "C) 3.41",
+            "D) 4.13"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "10 \u00d7 0 equals? (Q99)",
+        "options": [
+            "A) 0",
+            "B) 10",
+            "C) 1",
+            "D) 100"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "Which number is even? (Q100)",
+        "options": [
+            "A) 7",
+            "B) 9",
+            "C) 12",
+            "D) 15"
+        ],
+        "answer": "C"
+    }
+]
